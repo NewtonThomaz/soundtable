@@ -1,0 +1,35 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #08090c;
+}
+/* Estilo de rolagem personalizado */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111318;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2e3d;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #40465c;
+}
+/* Animação para pads piscando no modo de carregamento */
+@keyframes pulse-glowing {
+  0%, 100% { border-color: #06b6d4; box-shadow: 0 0 5px rgba(6, 182, 212, 0.4); }
+  50% { border-color: #ec4899; box-shadow: 0 0 20px rgba(236, 72, 153, 0.8); }
+}
+.pulsing-target {
+  animation: pulse-glowing 1s infinite;
+  cursor: cell !important;
+}
+/* Efeito de brilho de toque do pad */
+.pad-glow-emerald {
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.15);
+}
+.pad-glow-active {
+  box-shadow: 0 0 25px rgba(236, 72, 153, 0.6);
+  transform: scale(0.94);
+}
